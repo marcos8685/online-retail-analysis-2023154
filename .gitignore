@@ -7,3 +7,6 @@ data/online_retail_clean.csv.gz
 
 # Raw dataset (download from Moodle and place in ./data)
 data/Online Retail.xlsx
+
+# Word temporary lock files
+~$*
