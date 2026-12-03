@@ -8,7 +8,7 @@ Analysis of the UCI *Online Retail* dataset (541,909 invoice lines, Dec 2010 –
   2. EDA with static charts (line, bar, histogram, scatter, Pareto)
   3. Interactive dashboard (ipywidgets + matplotlib): date range, region, country, customer type, minimum order value, top-N products
   4. Conclusions, limitations and method choices
-- `data/Online Retail.xlsx` – raw data (untouched)
+- `data/Online Retail.xlsx` – raw data (not included in the repository: download it from the module Moodle page and place it in `data/`)
 - `data/online_retail_clean.csv.gz` – cleaned line-level output (created by the notebook)
 
 ## Run
